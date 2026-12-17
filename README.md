@@ -4,12 +4,12 @@ I've been working with Claude Code all year and rather enjoying having the AI de
 
 A few challenges I'm working on now:
 
-A simple and powerful task manager
-A travel planner and assistant
-A game finding monsters in the dark
-Working on developing my Home Assistant solutions
-A floor planner app using graphing and assumptions to simplify the process
-Every last little thought that enters my head... Thanks a lot, Claude
+* A simple and powerful task manager
+* A travel planner and assistant
+* A game finding monsters in the dark
+* Working on developing my Home Assistant solutions
+* A floor planner app using graphing and assumptions to simplify the process
+* Every last little thought that enters my head... Thanks a lot, Claude
 
 <!--
 **PerturbedSpark/PerturbedSpark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
